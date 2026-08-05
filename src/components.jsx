@@ -7,8 +7,8 @@ export const TALLY_FORM_ID = '81Ye6z'
 // REPLACE THESE LINKS BEFORE DEPLOYING
 // ─────────────────────────────────────────────────────────────
 export const LINKS = {
-  gumroad5: 'GUMROAD_5_LINK_HERE',
-  gumroad29: 'GUMROAD_29_LINK_HERE',
+  gumroad5: 'https://megamind42.gumroad.com/l/srddmo?wanted=true',
+  gumroad29: 'https://megamind42.gumroad.com/l/cuaqk?wanted=true',
 }
 
 // ── Embedded Tally waitlist form ──────────────────────────────
